@@ -1,25 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
-  <title id="title">Backend systems</title>
-  <desc id="desc">A minimal system map linking APIs and services, event processing, and data, with observability underneath.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammed Mizaj — backend engineering</title>
+  <desc id="desc">A dark green banner with a large outlined MD monogram.</desc>
   <defs>
-    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#25362a" stroke-width="1"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17261c"/><stop offset="1" stop-color="#0c120e"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c6efad" stroke-opacity=".055"/></pattern>
   </defs>
-  <rect width="1200" height="180" rx="8" fill="#111716"/>
-  <rect x="1" y="1" width="1198" height="178" rx="7" fill="url(#grid)" stroke="#3b4b3e"/>
-  <rect x="30" y="56" width="56" height="44" rx="4" fill="#1b2820" stroke="#617663"/>
-  <g transform="translate(37 64)">
-    <path fill="#fff" d="M2 4h5l4 10 4-10h5v20h-4V11l-3.5 9h-3L6 11v13H2z"/>
-    <path fill="#bce796" d="M24 4h5c6.5 0 11 4 11 10s-4.5 10-11 10h-5z"/>
+  <rect width="1200" height="350" rx="10" fill="url(#bg)"/>
+  <rect width="1200" height="350" rx="10" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="348" rx="9" fill="none" stroke="#344c39"/>
+  <g font-family="Arial, sans-serif">
+    <rect x="46" y="40" width="58" height="44" rx="5" fill="#1a2d1e" stroke="#627e60"/>
+    <path fill="#f5f7f2" d="M56 51h5l5 11 5-11h5v21h-4V58l-4 9h-4l-4-9v14h-4z"/>
+    <path fill="#b7e993" d="M80 51h4c7 0 11 4 11 10.5S91 72 84 72h-4z"/>
+    <text x="121" y="59" fill="#dce9da" font-size="12" font-weight="bold" letter-spacing="1.8">MUHAMMED MIZAJ</text>
+    <text x="121" y="77" fill="#91ad92" font-size="10" letter-spacing="1.5">BACKEND ENGINEERING</text>
+    <text x="46" y="155" fill="#a9da91" font-size="12" font-weight="bold" letter-spacing="2">BUILDING BEHIND THE INTERFACE</text>
+    <text x="46" y="207" fill="#f3f6f0" font-size="43" font-weight="bold">Backend systems.</text>
+    <text x="46" y="258" fill="#b7e993" font-size="43" font-weight="bold">Built to last.</text>
+    <text x="47" y="308" fill="#9cb29c" font-size="14" letter-spacing=".4">PYTHON  /  GO  /  RUST  /  DISTRIBUTED SYSTEMS</text>
+    <text x="758" y="244" fill="none" stroke="#a9d993" stroke-opacity=".32" stroke-width="2" font-size="205" font-weight="bold" letter-spacing="-15">MD</text>
   </g>
-  <g font-family="Arial, sans-serif" font-size="14" fill="#dce9db">
-    <rect x="170" y="49" width="220" height="60" rx="4" fill="#1d2a21" stroke="#59715d"/>
-    <text x="190" y="74" font-size="10" letter-spacing="1.2" fill="#a8c9a5">01 / INTERFACE</text><text x="190" y="95" font-weight="bold">APIs &amp; services</text>
-    <rect x="490" y="49" width="220" height="60" rx="4" fill="#263b2b" stroke="#a4c998"/>
-    <text x="510" y="74" font-size="10" letter-spacing="1.2" fill="#b7d9ae">02 / PROCESSING</text><text x="510" y="95" font-weight="bold">Events &amp; pipelines</text>
-    <rect x="810" y="49" width="220" height="60" rx="4" fill="#1d2a21" stroke="#59715d"/>
-    <text x="830" y="74" font-size="10" letter-spacing="1.2" fill="#a8c9a5">03 / PERSISTENCE</text><text x="830" y="95" font-weight="bold">Data layer</text>
-    <text x="490" y="144" font-size="10" letter-spacing="1.4" fill="#a8c9a5">OBSERVABILITY / TRACES · METRICS · LOGS</text>
-  </g>
-  <g stroke="#a4c998" fill="none" stroke-width="1.5"><path d="M390 79h100m-8-5 8 5-8 5M710 79h100m-8-5 8 5-8 5"/></g>
-  <circle cx="456" cy="79" r="3" fill="#bce796"/><circle cx="776" cy="79" r="3" fill="#bce796"/>
 </svg>
