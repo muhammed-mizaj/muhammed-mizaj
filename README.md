@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/backend-systems.svg" alt="An illustrated map connecting APIs and services to event processing, data, and observability" width="100%" />
-</p>
+
 
 # Muhammed Mizaj
 
